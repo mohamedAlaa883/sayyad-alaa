@@ -1,0 +1,6 @@
+{
+  "projects": { "default": "alaa-apps-c2aed" },
+  "targets": {
+    "alaa-apps-c2aed": { "hosting": { "sayyad": ["sayyad-alaa"] } }
+  }
+}
