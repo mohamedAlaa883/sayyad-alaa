@@ -1,0 +1,7 @@
+{
+  "hosting": {
+    "target": "sayyad",
+    "public": ".",
+    "ignore": ["firebase.json", ".firebaserc", "**/.*", "**/node_modules/**", "README.md", "t.txt", "part1.txt", "part2 (2).txt", "p3.txt", "p4.txt", "g4 (2).txt"]
+  }
+}
